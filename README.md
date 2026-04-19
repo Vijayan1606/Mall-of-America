@@ -1,18 +1,66 @@
-# Mall of America — Interactive Sales Deck
+# Mall of America — Interactive Sales Experience
 
-A cinematic, fully interactive browser-based sales deck for Mall of America — designed to replace fragmented pitch materials with a single immersive experience for retail tenants, sponsors, and event partners.
+A cinematic, AI-enhanced interactive sales deck for Mall of America — designed to replace fragmented pitch materials with a single immersive, high-impact browser experience.
 
-## Live Demo
-Deploy via Vercel:
+Built to communicate scale, energy, and commercial opportunity within seconds, this tool enables prospective tenants, sponsors, and event partners to explore the property independently or during live sales calls.
 
-## Tech Stack
-- React 18 + Vite
-- Tailwind CSS v3
-- Framer Motion
-- Lucide React
-- Cormorant Garamond + DM Sans (Google Fonts)
+---
 
-## Setup
+## 🔗 Live Demo
+
+https://mall-of-america-nine.vercel.app/
+
+---
+
+## 🎯 Product Vision
+
+Traditional sales processes for large retail destinations are fragmented — PDFs, videos, spreadsheets, and verbal storytelling.
+
+This project reimagines that workflow as a **single, unified interactive experience** that:
+
+* Creates immediate emotional impact
+* Communicates scale and differentiation instantly
+* Guides users toward business decisions
+* Works both as a **live sales tool** and a **self-guided experience**
+
+---
+
+## 🧠 Key Experience Principles
+
+* **Video-first storytelling** — cinematic visuals drive engagement
+* **Non-linear navigation** — users explore based on intent
+* **Luxury editorial design** — inspired by Apple, Tesla, and high-end fashion brands
+* **Business-driven structure** — every section leads toward action
+* **Performance-first** — optimized for smooth, responsive interaction
+
+---
+
+## 🧩 Core Sections
+
+* **Hero** — Cinematic introduction establishing scale and energy
+* **Why Mall of America** — Data-driven positioning and reach
+* **Retail & Luxury** — Brand ecosystem and positioning
+* **Dining & Lifestyle** — Experience beyond shopping
+* **Attractions & Entertainment** — Core differentiation driver
+* **Events Platform** — Venue capabilities and global activation potential
+* **Sponsorship** — Partnership tiers and activation opportunities
+* **Leasing Paths** — Tailored entry points for different tenant types
+* **Contact / CTA** — Conversion-focused inquiry pathways
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React 18 + Vite
+* **Styling:** Tailwind CSS v3
+* **Animation:** Framer Motion
+* **Icons:** Lucide React
+* **Typography:** Cormorant Garamond + DM Sans
+
+---
+
+## ⚙️ Setup
+
 ```bash
 npm install
 npm run dev       # development
@@ -20,42 +68,59 @@ npm run build     # production build
 npm run preview   # preview build
 ```
 
-## Structure
+---
+
+## 🏗️ Project Structure
+
 ```
 src/
 ├── components/
-│   ├── Nav.jsx           # Sticky nav, mobile menu
-│   ├── Hero.jsx          # Cinematic video hero + stats bar
-│   ├── WhyMOA.jsx        # Property overview + stats grid
-│   ├── Retail.jsx        # Retail env, tenants, luxury wing
-│   ├── Dining.jsx        # F&B section
-│   ├── Entertainment.jsx # Attractions grid
-│   ├── Events.jsx        # Event types + past highlights
-│   ├── Sponsorship.jsx   # 3 partnership tiers
-│   ├── Leasing.jsx       # 4 leasing paths
-│   ├── Contact.jsx       # 3-path inquiry form
-│   ├── CustomCursor.jsx  # Gold cursor
+│   ├── Nav.jsx
+│   ├── Hero.jsx
+│   ├── WhyMOA.jsx
+│   ├── Retail.jsx
+│   ├── Dining.jsx
+│   ├── Entertainment.jsx
+│   ├── Events.jsx
+│   ├── Sponsorship.jsx
+│   ├── Leasing.jsx
+│   ├── Contact.jsx
+│   ├── CustomCursor.jsx
 │   └── Footer.jsx
 ├── hooks/
-│   └── useInView.js      # Scroll animation hook
-├── App.jsx               # Loading screen + root
-└── index.css             # Design tokens + utilities
+│   └── useInView.js
+├── App.jsx
+└── index.css
 ```
 
-## Design Decisions
-- **Luxury Dark Editorial** aesthetic: black + gold, Cormorant Garamond, cinematic pacing
-- **Non-linear navigation**: users jump directly to their section of interest
-- **Three CTA paths**: every section drives toward leasing, sponsorship, or event booking
-- **Scroll animations**: Intersection Observer triggers Framer Motion per section
+---
 
-## AI Tools Used
-- Claude (Anthropic) — architecture, all JSX/CSS, animations, copywriting
-- Unsplash + Wikipedia Commons — supplemental imagery
+## 🎨 Design Direction
 
-## What I'd Improve With More Time
-- Self-hosted MOA video assets for better autoplay reliability
-- AI-generated luxury retail renderings (Midjourney)
-- Interactive SVG property floor map
-- Animated stat counters on scroll
-- CRM integration (HubSpot/Salesforce) on contact form
-- Deeper venue sub-modules per section
+* **Luxury Dark Editorial Aesthetic**
+  Black + gold palette with high-contrast typography
+
+* **Cinematic Flow**
+  Scroll-driven transitions and layered motion
+
+* **Minimal UI Chrome**
+  Focus on content, motion, and storytelling
+
+---
+
+* **Claude (Anthropic)**
+
+  * Component architecture
+  * UI implementation (React + Tailwind)
+  * Motion design patterns
+  * Copywriting and narrative structure
+
+---
+
+## 💡 Key Takeaway
+
+This project is not a website — it is a **productized sales experience**.
+
+It transforms how large-scale retail destinations communicate value, replacing static materials with a **dynamic, immersive, and conversion-focused tool**.
+
+---
