@@ -34,7 +34,7 @@ function VideoEmbed({ videoId, start = 0, title = '' }) {
   return (
     <div className="relative w-full h-full overflow-hidden bg-black">
       <iframe
-        src={`https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}&controls=0&showinfo=0&rel=0&iv_load_policy=3&modestbranding=1&start=${start}`}
+        src={`https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&loop=1&playlist=${videoId}&controls=0&showinfo=0&rel=0&iv_load_policy=3&modestbranding=1&start=${start}&vq=hd720&hd=1`}
         title={title}
         allow="autoplay; encrypted-media"
         allowFullScreen

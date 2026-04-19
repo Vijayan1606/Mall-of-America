@@ -20,7 +20,7 @@ export default function Hero() {
       {/* YouTube Video Background */}
       <div className="absolute inset-0 z-0 overflow-hidden bg-black">
         <iframe
-          src="https://www.youtube.com/embed/FPj2oljjs9Y?autoplay=1&mute=1&loop=1&playlist=FPj2oljjs9Y&controls=0&showinfo=0&rel=0&iv_load_policy=3&modestbranding=1&start=5"
+          src="https://www.youtube.com/embed/FPj2oljjs9Y?autoplay=1&mute=1&loop=1&playlist=FPj2oljjs9Y&controls=0&showinfo=0&rel=0&iv_load_policy=3&modestbranding=1&start=5&vq=hd720&hd=1"
           allow="autoplay; encrypted-media"
           allowFullScreen
           className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
